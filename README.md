@@ -1,4 +1,5 @@
-
+<p align="center">
+  <img src="assets/logo.png" alt="Student Marks Prediction Banner" width="760" />
 </p>
 
 # Student Marks Prediction
@@ -6,9 +7,13 @@
 <p align="center">
   <img src="https://img.shields.io/badge/Python-3.x-2D6A4F?style=flat-square&logo=python&logoColor=white" alt="Python 3" />
   <img src="https://img.shields.io/badge/Scikit--learn-Linear%20Regression-3A6B54?style=flat-square&logo=scikit-learn&logoColor=white" alt="Scikit-learn" />
-  <img src="https://img.shields.io/badge/Streamlit-Web%20App-C86D51?style=flat-square&logo=streamlit&logoColor=white" alt="Streamlit" />
+  <a href="https://mghpn4vdwtvp5hsgcjjqzh.streamlit.app/"><img src="https://img.shields.io/badge/Streamlit-Live%20Demo-C86D51?style=flat-square&logo=streamlit&logoColor=white" alt="Live Streamlit Demo" /></a>
   <img src="https://img.shields.io/badge/Test%20R%C2%B2-0.8341-2D6A4F?style=flat-square" alt="Test R2 Score 0.8341" />
   <img src="https://img.shields.io/badge/Test%20MAE-3.1511-5C6860?style=flat-square" alt="Test MAE 3.1511" />
+</p>
+
+<p align="center">
+  <strong>Live Demo:</strong> <a href="https://mghpn4vdwtvp5hsgcjjqzh.streamlit.app/">https://mghpn4vdwtvp5hsgcjjqzh.streamlit.app/</a>
 </p>
 
 > **Synthetic Data & Academic Disclaimer:** All records in `data/student_data.csv` are **purely synthetic sample data** generated programmatically for educational and modeling purposes—they do **not** represent real student records. Predicted scores are statistical estimates produced by a Linear Regression model and do **not** guarantee actual examination results.
@@ -346,33 +351,22 @@ student-marks-prediction/
 
 ## Live Deployment
 
-- **Current Status:** **Not yet deployed** (no GitHub repository or Streamlit Community Cloud app has been published yet).
-- **Live Application URL:** `[Pending Deployment — Add Streamlit Community Cloud URL here after deployment]`
+- **Current Status:** **Live on Streamlit Community Cloud**
+- **Live Demo:** https://mghpn4vdwtvp5hsgcjjqzh.streamlit.app/
+- **GitHub Repository:** https://github.com/misbba/student-marks-prediction
 
-### Readiness Verified
+### Deployment Configuration Verified
 
 - `requirements.txt` includes all required runtime packages (`pandas`, `numpy`, `scikit-learn`, `joblib`, `matplotlib`, `streamlit`).
 - `app.py` uses `Path(__file__).resolve().parent` for all asset, model, and evaluation file paths—zero hardcoded local machine paths.
 - Matplotlib runs with `matplotlib.use("Agg")` for headless Linux container compatibility on Streamlit Community Cloud.
 - `.gitignore` keeps caches and user-specific IDE files out of Git while tracking `app.py`, `requirements.txt`, `assets/logo.png`, `models/linear_regression_model.joblib`, `data/student_data.csv`, `results/`, and `screenshots/`.
 
-### Steps to Deploy on GitHub & Streamlit Community Cloud
+### Streamlit Community Cloud Setup Summary
 
-1. **Initialize Git and Push to GitHub** (from the project root):
-   ```powershell
-   git init
-   git add .
-   git commit -m "Add Student Marks Prediction project and documentation"
-   git branch -M main
-   git remote add origin https://github.com/<your-username>/<your-repo-name>.git
-   git push -u origin main
-   ```
-2. **Deploy on Streamlit Community Cloud:**
-   - Sign in to [share.streamlit.io](https://share.streamlit.io) with your GitHub account.
-   - Click **New app**.
-   - Select your repository (`<your-username>/<your-repo-name>`), branch (`main`), and main file path (`app.py`).
-   - Click **Deploy!** and wait for dependency installation from `requirements.txt`.
-3. Once the live app URL is assigned, replace the placeholder above with the deployed URL.
+1. **Repository:** Connected `misbba/student-marks-prediction` on branch `main` at [share.streamlit.io](https://share.streamlit.io).
+2. **Entry Point:** `app.py` with dependencies installed automatically from `requirements.txt`.
+3. **Live Application:** Accessible directly at [https://mghpn4vdwtvp5hsgcjjqzh.streamlit.app/](https://mghpn4vdwtvp5hsgcjjqzh.streamlit.app/).
 
 ---
 
