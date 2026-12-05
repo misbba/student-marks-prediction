@@ -1,0 +1,18 @@
+# Python caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# IDE user-specific files (keep shared .idea/runConfigurations/)
+.idea/*
+!.idea/runConfigurations/
+!.idea/runConfigurations/*.xml
+
+# OS / temporary artifacts
+.DS_Store
+Thumbs.db
