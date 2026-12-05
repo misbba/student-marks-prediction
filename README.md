@@ -1,5 +1,4 @@
-<p align="center">
-  <img src="assets/logo.png" alt="Student Marks Prediction Banner" width="760" />
+
 </p>
 
 # Student Marks Prediction
